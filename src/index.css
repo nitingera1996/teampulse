@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+
+  /* Accent (indigo) — kept under the "sweet" token names so shared UI primitives work */
+  --color-sweet-50: #eef2ff;
+  --color-sweet-100: #e0e7ff;
+  --color-sweet-200: #c7d2fe;
+  --color-sweet-300: #a5b4fc;
+  --color-sweet-400: #818cf8;
+  --color-sweet-500: #6366f1;
+  --color-sweet-600: #4f46e5;
+  --color-sweet-700: #4338ca;
+  --color-sweet-800: #3730a3;
+  --color-sweet-900: #312e81;
+
+  /* Neutral surfaces (slate) */
+  --color-surface-900: #0a0f1c;
+  --color-surface-800: #131a2b;
+  --color-surface-700: #1e2740;
+  --color-surface-600: #334155;
+  --color-surface-500: #64748b;
+
+  --color-danger: #ef4444;
+  --color-success: #22c55e;
+  --color-accent: #22d3ee;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: var(--color-surface-900);
+  color: var(--color-sweet-50);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
